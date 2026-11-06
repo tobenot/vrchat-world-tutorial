@@ -1,7 +1,5 @@
 # 你的第一个 VRChat 世界：从零到发布的完全手册
 
-> 本地维护资料（2026-10-11）：Dots修订的来源、补丁、台账和三个完整候选Git bundle已归项目`.local-artifacts/dots-copy-r1/`，冷启动先读其中`CURRENT.md`。原inbox路径为兼容指针，旧验证副本清退仍待精确确认。本次仅整理资料，不修改正文或正式网站，不上传私有资料。
-
 > Unity 场景、VRChat SDK、UdonSharp、多人同步与世界发布的中文教程。
 
 本书介绍 Unity 基础、VRChat SDK、UdonSharp 编程、多人同步、空间设计、性能检查与发布维护。基础章节从工具安装和场景组件讲起，不要求已有 Unity、C# 或 SDK 使用经验。
