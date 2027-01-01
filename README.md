@@ -1,15 +1,16 @@
 # 你的第一个 VRChat 世界：从零到发布的完全手册
 
+> **已停止维护**（2027 年 1 月 1 日）
+>
+> 本教程不再更新。仓库保留原文和历史版本，仅供参考。涉及 Unity 和 VRChat SDK 的操作，请以当前官方文档为准。
+
 > Unity 场景、VRChat SDK、UdonSharp、多人同步与世界发布的中文教程。
 
 本书介绍 Unity 基础、VRChat SDK、UdonSharp 编程、多人同步、空间设计、性能检查与发布维护。基础章节从工具安装和场景组件讲起，不要求已有 Unity、C# 或 SDK 使用经验。
 
-👉 **开始学习：<https://vrchat-world-tutorial.pages.dev>**
-
 [![Astro](https://img.shields.io/badge/Astro-5.18-BC52EE?logo=astro&logoColor=white)](https://astro.build)
 [![Starlight](https://img.shields.io/badge/Starlight-0.35-7E22CE)](https://starlight.astro.build)
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](./LICENSE)
-[![Cloudflare Pages](https://img.shields.io/badge/Deploy-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white)](https://vrchat-world-tutorial.pages.dev)
 
 ## 这是什么
 
@@ -30,7 +31,7 @@
 - **第九部 · 发布与维护**：发布、更新、维护、资料检索与创作者经济。
 - **附录 · 速查与参考**：术语表、快捷键、常见错误、资源链接——随时翻阅的工具箱。
 
-完整路线图见线上的 [前言](https://vrchat-world-tutorial.pages.dev/preface/)。
+完整路线图见[前言](./src/content/docs/preface.mdx)。
 
 ## 适合谁读
 
@@ -50,7 +51,7 @@ npm run dev
 构建（自动生成 OG 卡片 PNG → 跑 Astro build）：
 
 ```bash
-npm run build
+npm run build:book
 ```
 
 只跑死链严格检查：
@@ -98,7 +99,7 @@ npm run shift:chapters -- --from 5 --by +1            # 预览
 npm run shift:chapters -- --from 5 --by +1 --write    # 写入
 ```
 
-`npm run build` 默认会跑 `check:chapters:strict`，章号引用错误会阻断构建——CI 也是这条命令。
+`npm run build:book` 默认会跑 `check:chapters:strict`，章号引用错误会阻断构建。
 
 ## 项目文档
 
@@ -119,17 +120,6 @@ src/assets/images/     教程配图目录
 public/                静态资源（favicon / OG 图 / manifest）
 scripts/               构建与维护脚本（OG 图生成 / 章号检查 / 章号顺移 / 引号修复）
 ```
-
-## 部署
-
-本项目使用 Astro + Starlight，已在 Cloudflare Pages 部署。
-
-| 项目 | 值 |
-|---|---|
-| Framework preset | Astro |
-| Build command | `npm run build` |
-| Build output directory | `dist` |
-| Node version | ≥ 18 |
 
 ## License
 

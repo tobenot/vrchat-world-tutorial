@@ -6,9 +6,10 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "prebuild": "node scripts/build-og.mjs",
-    "build": "npm run check:chapters:strict && astro build",
-    "build:strict": "cross-env CHECK_LINKS=1 npm run build",
+    "prebuild:book": "node scripts/build-og.mjs",
+    "build": "node scripts/build-retired.mjs",
+    "build:book": "npm run check:chapters:strict && astro build",
+    "build:strict": "cross-env CHECK_LINKS=1 npm run build:book",
     "preview": "astro preview",
     "check:links": "cross-env CHECK_LINKS=1 astro build",
     "check:chapters": "node scripts/check-chapter-refs.mjs",
